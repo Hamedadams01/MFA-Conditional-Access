@@ -15,7 +15,7 @@ A hands-on lab where I registered a synced Houtech user for MFA using Microsoft 
 **1. Starting MFA registration**
 Signed in as Adrian Ross and got prompted to install Microsoft Authenticator as part of setting up MFA.
 
-![Install Microsoft Authenticator](images/01-install-authenticator.png)
+![Install Microsoft Authenticator](
 
 **2. Signing in to test it**
 Went through the sign-in flow with `aross@Houtech272.onmicrosoft.com` to trigger the registration process.
