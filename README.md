@@ -1,5 +1,4 @@
-# MFA-Conditional-Access
-# MFA & Conditional Access — Houtech Lab
+# MFA /Conditional Access
 
 ## Overview
 A hands-on lab where I registered a synced Houtech user for MFA using Microsoft Authenticator, then built and tested a Conditional Access policy to enforce MFA at the tenant level. This is the access-security half of my Unified Identity & Device Lifecycle Management capstone (the hybrid identity sync half is documented separately).
